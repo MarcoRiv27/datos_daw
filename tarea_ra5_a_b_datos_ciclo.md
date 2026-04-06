@@ -43,11 +43,13 @@
   
 ## 7) Tabla
 | Dato | Información |
+| -------------------- | ----------------------------------- |
 | 5 | Tiene pocos espectadores |
 | 8 | Obtienen más seguidores haciendo que cresca su canal|
 | 4 horas | Los directos largos atraen a más personas |
 | 1 euros | Bajos ingresos |
 |      |             |
+
 
 ## 8) Diagrama
 
