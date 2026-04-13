@@ -77,19 +77,19 @@
 
 ## 8) Diagrama
 
-Paciente
+-Paciente
 ↓
-Datos médicos
+-Datos médicos
 ↓
-Big Data
+-Big Data
 ↓
-Análisis de datos
+-Análisis de datos
 ↓
-Modelo Machine Learning / Deep Learning
+-Modelo Machine Learning / Deep Learning
 ↓
-Inteligencia Artificial
+-Inteligencia Artificial
 ↓
-Diagnóstico o recomendación
+-Diagnóstico o recomendación
 
 ## 9) Problemas
 - Problema 1: Datos médicos incompletos
